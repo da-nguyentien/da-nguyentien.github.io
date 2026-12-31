@@ -9,8 +9,8 @@ redirect_from:
 
 Professional experience
 ======
-* **Social and Agricultural Economics Researcher and Field Coordinator**, CIFOR-ICRAF, Hanoi (April 2024 - present)
-  * Farming systems, technology adoption, fertilizer management
+* **Researcher**, CIFOR-ICRAF, Hanoi (April 2024 - present)
+  * Coffee farming systems, nitrogen fertilizer management, farmer adoption
 * **Researcher**, Center for Agrarian System Research and Development (CASRAD), Hanoi (2019 - 2024)
   * Agricultural value chains, agroecology
 * **Project Coordinator**, Agricultural Project Management Board (APMB), Hanoi (2008 - 2018)
