@@ -10,7 +10,7 @@ redirect_from:
 Professional experience
 ======
 * **Researcher**, CIFOR-ICRAF, Hanoi (April 2024 - present)
-  * Coffee farming systems, nitrogen fertilizer management, farmer adoption
+  * Coffee farming systems, nitrogen fertilizer management, farmers' adoption
 * **Researcher**, Center for Agrarian System Research and Development (CASRAD), Hanoi (2019 - 2024)
   * Agricultural value chains, agroecology
 * **Project Coordinator**, Agricultural Project Management Board (APMB), Hanoi (2008 - 2018)
