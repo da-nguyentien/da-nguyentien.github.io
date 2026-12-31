@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Agronomy Researcher at the Center for International Forestry Research and World Agroforestry (CIFOR-ICRAF) in Hanoi, Vietnam. My work covers farming systems, technology adoption and fertilizer management.
+I am an Agronomy Researcher at the World Agroforestry (ICRAF), Vietnam office. My work covers farming systems, nutrient management, and technology adoption.
 
 Research interests
 ======
