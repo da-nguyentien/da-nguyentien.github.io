@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Agronomy Researcher at the World Agroforestry (ICRAF), Vietnam office. My work covers farming systems, nutrient management, and technology adoption.
+I am an Agronomy Researcher at the World Agroforestry (ICRAF), Vietnam country office. My work covers farming systems, nutrient management, and technology adoption.
 
 Research interests
 ======
