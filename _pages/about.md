@@ -19,6 +19,6 @@ See my [publications](/publications/) and [CV](/cv/).
 
 Field work
 ======
-<img src="/images/coffee-field.jpg" alt="Sitting beside a cart of field equipment in a coffee plot" style="width:100%;max-width:700px">
+<img src="/images/coffee-field.jpg" alt="Rows of coffee trees in the field" style="width:100%;max-width:700px">
 
-<img src="/images/coffee-harvest.jpg" alt="Harvesting coffee cherries onto a tarpaulin" style="width:100%;max-width:450px">
+<img src="/images/coffee-harvest.jpg" alt="Holding freshly harvested coffee cherries" style="width:100%;max-width:450px">
