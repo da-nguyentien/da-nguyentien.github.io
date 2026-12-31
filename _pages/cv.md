@@ -27,9 +27,10 @@ Education
 
 Skills
 ======
-* R and Stata programming
-* Econometric modelling
+* Agronomic on-field experiments
+* GHG measurement
 * Focus group discussions
+* R programming
 
 Publications
 ======

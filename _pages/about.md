@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-I am a Social and Agricultural Economics Researcher and Field Coordinator at the Center for International Forestry Research and World Agroforestry (CIFOR-ICRAF) in Hanoi, Vietnam. My work covers farming systems, technology adoption and fertilizer management.
+I am an Agronomy Researcher at the Center for International Forestry Research and World Agroforestry (CIFOR-ICRAF) in Hanoi, Vietnam. My work covers farming systems, technology adoption and fertilizer management.
 
 Research interests
 ======
-* Technology adoption
-* Farming systems
+* Coffee farming systems
 * Greenhouse gas emissions
+* Soil health
 
 See my [publications](/publications/) and [CV](/cv/).
 
