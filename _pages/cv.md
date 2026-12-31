@@ -13,7 +13,7 @@ Professional experience
   * Coffee farming systems, nitrogen fertilizer management, farmers' adoption
 * **Researcher**, Center for Agrarian System Research and Development (CASRAD), Hanoi (2019 - 2024)
   * Agricultural value chains, agroecology
-* **Project Coordinator**, Agricultural Project Management Board (APMB), Hanoi (2008 - 2018)
+* **Project Coordinator**, Agricultural Project Management Board (APMB), Hanoi (2008 - 2019)
   * Technical coordination, planning, monitoring and evaluation
 
 Education
