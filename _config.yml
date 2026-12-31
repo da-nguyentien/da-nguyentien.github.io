@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Da Nguyen"
 title_separator          : "-"
 name                     : &name "Da Nguyen"
-description              : &description "Da Nguyen - Social and Agricultural Economics Researcher"
+description              : &description "Da Nguyen - Agronomy Researcher"
 url                      : https://da-nguyentien.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Da Nguyen"
   pronouns         : # example: "she/her"  
-  bio              : "Social and Agricultural Economics Researcher"
+  bio              : "Agronomy Researcher"
   location         : "Hanoi, Vietnam"
   employer         : "CIFOR-ICRAF"
   uri              : # URL
