@@ -28,7 +28,7 @@ Education
 Skills
 ======
 * Agronomic on-field experiments
-* GHG measurement
+* GHG measurements
 * Focus group discussions
 * R programming
 
